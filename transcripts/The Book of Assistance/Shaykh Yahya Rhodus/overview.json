@@ -1,0 +1,129 @@
+{
+  "title": "The Book of Assistance (Risālat al-Muʿāwana)",
+  "title_ar": "رسالة المعاونة والمظاهرة والمؤازرة",
+  "teacher": "Shaykh Yahya Rhodus",
+  "playlist": "https://www.youtube.com/playlist?list=PLMD65DMBWQG5W2sH9hPyt5LUo3ShGvUDL",
+  "language": "auto",
+  "skip_leading_silence": true,
+  "description": "English course: Shaykh Yahya Rhodus reading and explaining The Book of Assistance (Risālat al-Muʿāwana) of Imām ʿAbdallāh ibn ʿAlawī al-Ḥaddād, a work of tazkiyah, in the English translation of Mostafa al-Badawi. 36 recordings, about 34 hours.",
+  "origin": {
+    "type": "local",
+    "folder": "Tazkiyah/The Book of Assistance/Shaykh Yahya Rhodus"
+  },
+  "youtube_ids": {
+    "1": "VhTISx3VRZs",
+    "2": "kyj0gG0YUsg",
+    "3": "JOt1g7v_TMI",
+    "4": "5rtKpjg9t_k",
+    "5": "U014QfBV-ns",
+    "6": "uQkpmY36Jsk",
+    "7": "xzwXfHPFl4k",
+    "8": "_GxZQGkWQ6Q",
+    "9": "HSlqqj7k-XQ",
+    "10": "pAuCQqEIliQ",
+    "11": "Uk7J8C_EpJs",
+    "12": "aJ8sexy_BHc",
+    "13": "HlYIADUaez8",
+    "14": "tItL_JaaxLo",
+    "15": "hZNTXzioQws",
+    "16": "FVZCasKYuq0",
+    "17": "cqEbd0LwyPQ",
+    "18": "X0ATkpN1j88",
+    "19": "0M9uyNai2SI",
+    "22": "TSiBzvsD7Cs",
+    "23": "UYm5cP8u4s0",
+    "24": "A4whfNJHYEs",
+    "25": "uSU6HxpBAwU",
+    "26": "Mcay9s5_E1A",
+    "27": "cRtsbvp65Zc",
+    "28": "6zXDDTvQoCo",
+    "29": "qVPfWm5gg-U",
+    "30": "2Opnwv7jOIs",
+    "31": "f1Obsltrbac",
+    "32": "VkXDkOQFycg",
+    "33": "fxIutVIXlbk",
+    "34": "vOZWgBXl7VY",
+    "35": "YU9mFyeg4fs",
+    "36": "Sde3BEmCq64"
+  },
+  "notes": [
+    "Recordings from a SeekersGuidance course folder (Talip), moved on 2026-11-29 from `#Durūs/#SEEKERSGUIDANCE/The Book of Assistance` to `Video (original)` in the recordings folder; the numbered mp3s were extracted from them (renames-from-seekersguidance.json in the recordings folder lists the original names). The videos were deleted on 2026-12-08 at Talip's request to save space (29 GB); only the mp3s are kept. Lesson number = the teacher's own number 1-36.",
+    "Imām al-Ḥaddād was Shafiʿi (Talip, 2026-11-29), but this is a work of tazkiyah, not fiqh: do not cite it, or the lessons on it, for the position of the Shafiʿi school.",
+    "34 of the 36 lessons are also in the YouTube playlist (its titles carry the same numbers; 20 and 21 are missing there). Their durations match the local files to within 1 second, so the timestamps link to the YouTube video. Lessons 20 and 21 exist only as local mp3 files and have no links.",
+    "Page numbers in the lesson titles (\"page 7\") are the printed pages of the Fons Vitae translation that is in this repo as tazkiyah/books/Shaykh Abdallah ibn Alawi al-Haddad/The Book of Assistance (checked against its contents page on 2026-11-29).",
+    "Whisper large-v3, without VAD and without hotwords, language auto (English lessons with Arabic quotations). Unreviewed machine output.",
+    "Topics are suggestions made by DeepSeek from samples of each unreviewed transcript (2026-11-29). File names of lessons 19-27, 29-31 and 33 (originally only numbered) name the book's chapters they cover, matched from these samples and the book's order; the other names come from the course files."
+  ],
+  "topics": {
+    "1": "Introduction to Imam al-Haddad: his life and biography",
+    "2": "Introduction of the author Imam al-Haddad",
+    "3": "Author's humility and sincerity of intention in writing the treatise",
+    "4": "Chapter on Certainty (Yaqeen)",
+    "5": "Chapter on Intention: sincerity, multiple intentions, and reward",
+    "6": "Chapter on Vigilance (Muraqabah)",
+    "7": "Chapter on the inner and outer self: improving the inward over outward appearance",
+    "8": "Chapter on Regular Devotions: filling time with worship and the value of time",
+    "9": "Chapter on Regular Devotions: proprieties of awrad, nawafil, Quran recitation and witr",
+    "10": "Chapter on reciting the Quran: daily wird, consistency, and reflection",
+    "11": "Chapter on acquiring knowledge: beneficial knowledge and its categories",
+    "12": "Chapter on Remembrance: dhikr, its merit, etiquettes, and using a rosary",
+    "13": "Chapter on Reflection: its importance, best times, and reflecting on creation",
+    "14": "Chapter on Reflection: ways of reflection and their fruits",
+    "15": "Chapter 10: holding fast to the Book and Sunna and referring disputes to them",
+    "16": "Chapter on Doctrine: correcting and protecting belief, Ahl al-Sunnah wa al-Jama'ah",
+    "17": "Chapter on religious obligations: obligations, prohibitions, and supererogatory devotions",
+    "18": "Chapter on cleanliness: outward and inward purity",
+    "19": "Following the Sunnah outwardly and inwardly, with emphasis on adab and moderation",
+    "20": "Etiquettes of speech, sleep, and dreams from the Book of Assistance",
+    "21": "Conduct in mosques and the ritual prayer",
+    "22": "Prayer in congregation: following the imam properly and its virtues",
+    "23": "Rulings and etiquettes of zakat - zakat al-fitr",
+    "24": "Book of Fasting: virtues of Ramadan and fasting",
+    "25": "Hajj and Umrah: obligation, ability, vows and oaths",
+    "26": "Chapter on scrupulousness (wara): avoiding the unlawful and doubtful",
+    "27": "Enjoining good and forbidding evil: obligation, degrees, and conditions",
+    "28": "Social duties: personal and public charges, rights of parents",
+    "29": "Chapter on loving and hating for Allah's sake and kindness",
+    "30": "Sincere counsel to Muslims: religion is naseeha",
+    "31": "Greeting all Muslims with salam and having a good opinion of others",
+    "32": "Chapter 27: Repentance, hope and fear",
+    "33": "Chapter on patience (sabr) and chapter on gratitude (shukr)",
+    "34": "Chapter 30: On Renunciation (Zuhd)",
+    "35": "Chapter 31: Reliance on Allah (tawakkul) and its link to tawhid",
+    "36": "Divine love and contentment (mahabbah and rida)"
+  },
+  "topics_label": "Topic (suggested)",
+  "chapter_map": [
+    {
+      "chapter": "Introduction: the author and his preface",
+      "lesson_from": 1,
+      "lesson_to": 3
+    },
+    {
+      "chapter": "Chapters 1-5: certainty, intention, vigilance, inner and outer self, regular devotions",
+      "lesson_from": 4,
+      "lesson_to": 9
+    },
+    {
+      "chapter": "Chapters 6-13: Qur'an, knowledge, remembrance, reflection, Book and Sunna, doctrine, obligations, cleanliness",
+      "lesson_from": 10,
+      "lesson_to": 18
+    },
+    {
+      "chapter": "Chapters 14-22: following the Sunna, mosques, prayer, zakat, fasting, pilgrimage, scrupulousness, enjoining good",
+      "lesson_from": 19,
+      "lesson_to": 27
+    },
+    {
+      "chapter": "Chapters 23-27: social duties, kindness, counsel, salutations, repentance",
+      "lesson_from": 28,
+      "lesson_to": 32
+    },
+    {
+      "chapter": "Chapters 28-32: fortitude, gratitude, renunciation, reliance on God, divine love",
+      "lesson_from": 33,
+      "lesson_to": 36
+    }
+  ],
+  "chapter_map_source": "manual"
+}
